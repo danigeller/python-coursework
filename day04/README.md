@@ -125,3 +125,44 @@ I asked Copilot to display the comparison results directly on the webpage and re
 ### Prompt 3 – Adding Validation and Requirements
 
 I asked Copilot to check that the FASTA file contains at least two protein sequences and to create a `requirements.txt` file listing the required libraries.
+---
+
+# Day 05 – Automated Tests
+
+## About the Assignment
+
+For Day 05, I continued working on my protein sequence comparison application from Day 04.
+
+This time, the goal was to add automated tests to check that the Python code works correctly.
+
+Instead of testing everything manually, I used **pytest**, a Python library that runs tests automatically.
+
+## What Did I Test?
+
+I created a new file called `test_app.py` with five tests:
+
+1. Checking that the program reads valid FASTA sequences.
+2. Checking that the program rejects files containing only one protein sequence.
+3. Checking that the program rejects invalid amino acid characters.
+4. Checking that two identical protein sequences give 100% identity.
+5. Checking that three protein sequences produce exactly three comparisons.
+
+All five tests passed successfully!
+
+## Using AI
+
+I used GitHub Copilot in VS Code to help me write the automated tests.
+
+I asked Copilot to create five simple tests using pytest, without changing my existing Python code.
+
+Copilot also helped me install pytest and run the tests.
+
+## How to Run the Tests
+
+From the main repository folder, run:
+
+```bash
+python -m pytest day04/test_app.py -q
+```
+
+If everything works correctly, the terminal should show that all five tests passed.
