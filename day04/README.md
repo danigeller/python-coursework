@@ -125,6 +125,7 @@ I asked Copilot to display the comparison results directly on the webpage and re
 ### Prompt 3 – Adding Validation and Requirements
 
 I asked Copilot to check that the FASTA file contains at least two protein sequences and to create a `requirements.txt` file listing the required libraries.
+
 ---
 
 # Day 05 – Automated Tests
