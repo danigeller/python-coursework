@@ -126,6 +126,36 @@ I asked Copilot to display the comparison results directly on the webpage and re
 
 I asked Copilot to check that the FASTA file contains at least two protein sequences and to create a `requirements.txt` file listing the required libraries.
 
+## How to Run the Web Application
+
+To open the web application, first open the `python-coursework` project in VS Code.
+
+Open the terminal and install the required Python libraries (if they are not already installed):
+
+```bash
+python -m pip install -r day04/requirements.txt
+```
+
+Then, run the Flask application from the main repository folder:
+
+```bash
+python day04/app.py
+```
+
+Once the application starts, open your browser and go to:
+
+http://127.0.0.1:5000
+
+### How to Use the Application
+
+1. Click **Choose File** and upload a FASTA file containing at least two protein sequences.
+2. Click **Compare Sequences**.
+3. The application will display the comparison results in a table.
+4. Click **Download Excel** to save the results as an Excel file.
+
+You can use the example file `day04/opsin_sequences.fasta` to test the application.
+
+To stop the application, return to the VS Code terminal and press **Ctrl + C**.
 ---
 
 # Day 05 – Automated Tests
