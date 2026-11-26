@@ -92,7 +92,7 @@ These tests showed that the application can handle these input errors without cr
 
 ## Project Files
 
-* `opsin_sequences.fasta` – Contains the original 8 opsin sequences used for testing.
+* `opsin_sequnces.fasta` – Contains the original 8 opsin sequences used for testing.
 * `sequence_comparison.py` – Contains the original sequence alignment logic.
 * `app.py` – Runs the Flask web application.
 * `templates/index.html` – Defines the web interface.
@@ -153,7 +153,7 @@ http://127.0.0.1:5000
 3. The application will display the comparison results in a table.
 4. Click **Download Excel** to save the results as an Excel file.
 
-You can use the example file `day04/opsin_sequences.fasta` to test the application.
+You can use the example file `day04/opsin_sequnces.fasta` to test the application.
 
 To stop the application, return to the VS Code terminal and press **Ctrl + C**.
 ---
@@ -193,6 +193,7 @@ Copilot also helped me install pytest and run the tests.
 From the main repository folder, run:
 
 ```bash
+python -m pip install -r day04/requirements.txt
 python -m pytest day04/test_app.py -q
 ```
 
