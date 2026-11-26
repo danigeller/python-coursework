@@ -1,0 +1,4 @@
+biopython
+flask
+matplotlib
+openpyxl
