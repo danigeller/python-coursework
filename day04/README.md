@@ -146,6 +146,14 @@ Once the application starts, open your browser and go to:
 
 http://127.0.0.1:5000
 
+On macOS, port 5000 may already be in use. If so, run the application on port 5001 instead:
+
+```bash
+python -m flask --app day04/app.py run --port 5001
+```
+
+Then open http://127.0.0.1:5001 in your browser.
+
 ### How to Use the Application
 
 1. Click **Choose File** and upload a FASTA file containing at least two protein sequences.

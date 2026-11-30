@@ -62,6 +62,14 @@ Open your browser and go to:
 
 http://127.0.0.1:5000/
 
+On macOS, port 5000 may already be in use. If so, run the application on port 5001 instead:
+
+```bash
+python -m flask --app day06/app.py run --port 5001
+```
+
+Then open http://127.0.0.1:5001 in your browser.
+
 Upload a FASTA file and click **Compare Sequences**.
 
 You can download the comparison results as an Excel file and the heatmap as a PNG image.

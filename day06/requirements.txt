@@ -2,3 +2,4 @@ biopython
 flask
 matplotlib
 openpyxl
+pytest
